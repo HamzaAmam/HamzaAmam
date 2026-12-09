@@ -7,6 +7,7 @@
 
 <p align="center">
   <a href="https://hamzaamam.com"><img src="https://img.shields.io/badge/Portfolio-hamzaamam.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/hamza-amam/"><img src="https://img.shields.io/badge/LinkedIn-hamza--amam-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:HamzaAmam0102@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 

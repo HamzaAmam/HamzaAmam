@@ -9,7 +9,7 @@ Mechanical engineering student at the University of South Carolina (B.S. expecte
 - [**Gate valve design and analysis**](https://github.com/HamzaAmam/gate-valve-cad-project): team lead on a full Creo Parametric valve with drawings, a 43-component assembly, static and thermal studies, and a 3D-printed handwheel.
 - [**Nonlinear equation solver**](https://github.com/HamzaAmam/python-projects): bisection and Newton-Raphson written from scratch in Python, with 25 automated tests and worked engineering examples.
 - **1999 Corvette C5 restoration**: LS1 swap, coilover conversion and electrical repair on a salvage car, finished a day before my move-in deadline.
-- [**Engineering notes**](https://github.com/HamzaAmam/engineering-notes): statics and differential equations notes and references.
+- [**Engineering notes**](https://github.com/HamzaAmam/engineering-notes): statics study guide with worked examples and practice problems, more subjects in progress.
 
 ## Tools
 

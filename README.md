@@ -4,10 +4,11 @@ Mechanical engineering student at the University of South Carolina (B.S. expecte
 
 **Looking for Summer 2027 internships** in automotive, aerospace, manufacturing, robotics or product design.
 
-Currently an AI Model Trainer for mechanical engineering at Handshake, reviewing SOLIDWORKS drawings and models. [Resume (PDF)](https://hamzaamam.com/resume/Hamza_Amam_Resume.pdf)
+Most recently an AI Model Trainer for mechanical engineering at Handshake (Aug to Nov 2026), building SOLIDWORKS reference models and grading AI-generated CAD. [Resume (PDF)](https://hamzaamam.com/resume/Hamza_Amam_Resume.pdf)
 
 ## Projects
 
+- [**GripAssist EMG-controlled hand exoskeleton**](https://hamzaamam.com/projects/hand-exoskeleton.html): a $20 tendon-driven assistive glove (Sep 2026 to present). An EMG sensor and Arduino drive three servos that reel cables to close the fingers; every part modeled in SOLIDWORKS and 3D printed. Working prototype since Dec 2026.
 - [**Gate valve design and analysis**](https://github.com/HamzaAmam/gate-valve-cad-project): team lead on a full Creo Parametric valve with drawings, a 43-component assembly, static and thermal studies, and a 3D-printed handwheel.
 - [**Nonlinear equation solver**](https://github.com/HamzaAmam/python-projects): bisection and Newton-Raphson written from scratch in Python, with 25 automated tests and worked engineering examples.
 - **1999 Corvette C5 restoration**: LS1 swap, coilover conversion and electrical repair on a salvage car, finished a day before my move-in deadline.
@@ -15,7 +16,7 @@ Currently an AI Model Trainer for mechanical engineering at Handshake, reviewing
 
 ## Tools
 
-SOLIDWORKS · Creo · FEA · Python · MATLAB · Blender · 3D printing · Git
+SOLIDWORKS · Creo · FEA · Arduino · Python · MATLAB · Blender · 3D printing · Git
 
 ## Find me
 
